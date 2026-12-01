@@ -1,0 +1,21 @@
+/* Royal Wedding Film V5.2 — independent section after the couple album. */
+.film-showcase{position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 76% 40%,#72364a99 0%,transparent 54%),linear-gradient(155deg,#200d17,#3b1425 46%,#180c15);text-align:center}
+.film-showcase::before{content:"";pointer-events:none;position:absolute;inset:20px;border:1px solid #d7aa6752}
+.film-showcase>.film-inner{position:relative;z-index:1;max-width:1080px;margin:0 auto}
+.film-showcase .film-heading{max-width:650px;margin:0 auto 28px}
+.film-showcase h2{font-family:Georgia,"Times New Roman",serif;color:#fff0d2;font-size:clamp(34px,4vw,58px);line-height:1.22;margin:.35em 0}
+.film-showcase .film-intro{color:#f0d9c7;line-height:1.8;font-size:clamp(15px,1.6vw,18px)}
+.film-showcase .film-frame{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,330px);gap:clamp(20px,4vw,55px);align-items:center;padding:clamp(18px,3vw,36px);border:1px solid #edc78a7e;background:linear-gradient(135deg,#461c2bc7,#210f1bbd);box-shadow:0 22px 50px #0804098c,0 0 0 6px #c8995532}
+.film-showcase .film-copy{text-align:left;min-width:0}
+.film-showcase .film-monogram{font:italic clamp(70px,9vw,125px) Georgia,serif;line-height:1;color:#f5d399;text-shadow:0 0 26px #e8bc7b3b;margin:0 0 20px}
+.film-showcase .film-copy h3{font-family:Georgia,"Times New Roman",serif;font-size:clamp(24px,2.6vw,37px);font-weight:400;color:#ffe6c1;margin:0 0 14px}
+.film-showcase .film-copy p{line-height:1.9;color:#ecd7d2}
+.film-showcase .film-label{font-size:12px;text-transform:uppercase;letter-spacing:.22em;color:#f4c98b;font-weight:700}
+.film-showcase .film-meta{font-size:13px;color:#e5bfc1}
+.film-showcase .film-frame video{display:block;width:100%;max-width:320px;aspect-ratio:9/16;height:auto;object-fit:contain;margin:auto;background:#0f0a10;border:3px solid #e4bd80;border-radius:7px;box-shadow:0 16px 38px #0b050b99}
+.film-showcase .film-note{font-size:12px;color:#d8b9bb;line-height:1.7;margin:14px 0 0}
+.film-showcase .film-watch-link{display:inline-block;margin-top:17px;color:#ffdea7;text-decoration:underline;text-underline-offset:4px}
+.film-showcase .film-watch-link:hover{color:#fff4d9}
+.film-showcase #filmStatus{min-height:1.5em;font-size:13px;color:#ffd9a8}
+@media(max-width:750px){.film-showcase .film-frame{grid-template-columns:1fr;gap:20px}.film-showcase .film-copy{text-align:center;order:1}.film-showcase .film-frame video{order:2;width:min(100%,280px)}.film-showcase .film-monogram{font-size:72px;margin:0 0 10px}.film-showcase .film-note{max-width:460px;margin:12px auto 0}.film-showcase::before{inset:12px}}
+@media(prefers-reduced-motion:reduce){.film-showcase *{scroll-behavior:auto!important;animation:none!important;transition:none!important}}

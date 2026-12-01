@@ -34,3 +34,7 @@ Khong can dong bo cung mot duoi file. Website se tu tim file phu hop.
 2. Them nhac vao `assets/music/wedding-song.mp3`.
 3. Them anh vao thu muc `image/`.
 4. Mo `index.html` de chay local hoac deploy online.
+
+## Wedding Film V5.2 — website video (December 2026)
+
+The Royal Vertical V5.2 wedding video is embedded **after the Album section and before Event** in [`demo/index.html`](demo/index.html), under the nav label **Phim cưới**. Direct Pages link: https://trinhtanphat.github.io/wedding_tan_phat_hong_ngoc/demo/#film . MP4: [`assets/videos/phat-ngoc-royal-wedding-v52.mp4`](assets/videos/phat-ngoc-royal-wedding-v52.mp4), 40 seconds at 1080×1920, with separate JPEG poster. The section uses `demo/film-v52.css` and `demo/film-v52.js` (background invitation audio pauses when the video starts; no autoplay and video is lazy-loaded with preload=none). Run `node tools/verify-film-v52.mjs` before publishing. Video source: approved Wedding Film Studio V5.2 demo using the existing couple portrait and wedding song. This remains a one-photo preview, not the official full wedding film. Only this specific MP4/poster was copied from the private film repository; its remaining sources and unreleased movies stay private.
